@@ -42,14 +42,10 @@ app = Flask(__name__)
 app.secret_key = "your_secret_key"
 
 # ---------- Mongo (left as you had it) ----------
-client = MongoClient("mongodb+srv://myuser:anu2005@cluster0.8zt7c53.mongodb.net/")
-db = client["users_db"]
-users_collection = db["users"]
-MONGO_URI = os.getenv("MONGO_URI")
-if MONGO_URI:
-    client = MongoClient(MONGO_URI)
-    db = client["users_db"]
-    users_collection = db["users"]
+# MongoDB disabled
+client = None
+db = None
+users_collection = None
 
 ################################################################################
 # LOAD MODEL
