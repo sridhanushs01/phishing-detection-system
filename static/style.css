@@ -1,0 +1,143 @@
+/* Homepage with background image and welcome text */
+body.homepage {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: url('/static/images/background.jpg') no-repeat center center fixed;
+    background-size: cover;
+    min-height: 100vh;
+    color: #e0e0e0;
+    display: flex;
+    flex-direction: column;
+}
+
+.top-nav {
+    display: flex;
+    justify-content: flex-end;
+    padding: 20px 40px;
+    background: rgba(10, 35, 66, 0.75);
+    box-shadow: 0 2px 12px rgba(0,0,0,0.3);
+}
+
+.top-nav a {
+    color: #38d9a9;
+    font-weight: 600;
+    text-decoration: none;
+    margin-left: 24px;
+    font-size: 1.1em;
+    transition: color 0.3s;
+}
+
+.top-nav a:hover {
+    color: #73ffd1;
+}
+
+.main-title-container {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.main-title {
+    font-size: 5vw;
+    font-weight: 900;
+    letter-spacing: 0.15em;
+    text-shadow:
+       2px 2px 4px rgba(255, 255, 255, 0.7);
+    user-select: none;
+    color: black;  /* changed from cyan to black */
+    text-transform: uppercase;
+    margin-bottom: 0.25em;
+}
+
+
+.sub-title {
+    font-size: 2vw;
+    font-weight: 600;
+    color: #a1dbffcc;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    user-select: none;
+}
+
+/* Common style for login, register, dashboard pages */
+body.formpage {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #1f2a68, #284367);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.centered-card {
+    background: rgba(40, 57, 101, 0.9);
+    padding: 40px 50px;
+    border-radius: 20px;
+    box-shadow: 0 8px 32px rgba(10, 35, 66, 0.7);
+    backdrop-filter: blur(10px);
+    width: 100%;
+    max-width: 430px;
+    box-sizing: border-box;
+    text-align: center;
+    color: #e0e0e0;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="email"] {
+    width: 100%;
+    padding: 15px 20px;
+    font-size: 1.1em;
+    border: none;
+    border-radius: 50px;
+    outline: none;
+    margin-bottom: 16px;
+    background: #253053;
+    color: #eee;
+    box-shadow: inset 0 0 10px rgba(255, 255, 255, 0.08);
+    transition: box-shadow 0.3s;
+}
+
+input:focus {
+    box-shadow: 0 0 0 3px #a6ccd4;
+}
+
+button {
+    width: 100%;
+    padding: 15px 0;
+    font-size: 1.2em;
+    color: #fff;
+    background: linear-gradient(135deg, #3366ff, #1dccec);
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    margin-top: 10px;
+    box-shadow: 0 4px 12px rgba(24, 28, 58, 0.14);
+    transition: background 0.3s;
+}
+
+button:hover {
+    background: linear-gradient(135deg, #1dccec, #3366ff);
+}
+
+.flash {
+    margin: 12px 0;
+    padding: 10px;
+    background: #ee5253;
+    color: #fff;
+    border-radius: 6px;
+}
+
+a {
+    color: #38d9a9;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+a:hover {
+    text-decoration: underline;
+}

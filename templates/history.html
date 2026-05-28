@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>URL History</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6ff;
+            padding: 20px;
+        }
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+        th, td {
+            padding: 10px;
+            border-bottom: 1px solid #ddd;
+            text-align: left;
+            font-size: 14px;
+        }
+        th {
+            background: #667eea;
+            color: white;
+        }
+        tr:hover {
+            background: #f1f1ff;
+        }
+        .safe {
+            color: green;
+            font-weight: bold;
+        }
+        .phish {
+            color: red;
+            font-weight: bold;
+        }
+        .back-btn {
+            margin-top: 15px;
+            display: inline-block;
+            background: #667eea;
+            color: white;
+            padding: 10px 15px;
+            border-radius: 8px;
+            text-decoration: none;
+        }
+        .back-btn:hover {
+            background: #5568d9;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h2>Checked URL History</h2>
+
+    <table>
+        <tr>
+            <th>Timestamp</th>
+            <th>URL</th>
+            <th>ML Phishing?</th>
+            <th>ML %</th>
+            <th>Behavior Score</th>
+            <th>Behavior Result</th>
+            <th>Details</th>
+        </tr>
+
+        {% for row in rows %}
+        <tr>
+            <td>{{ row[0] }}</td>
+            <td>{{ row[1] }}</td>
+
+            {% if row[2] == "True" %}
+                <td class="phish">Phishing</td>
+            {% else %}
+                <td class="safe">Safe</td>
+            {% endif %}
+
+            <td>{{ row[3] }}%</td>
+            <td>{{ row[4] }}</td>
+
+            {% if row[5] == "MALICIOUS" %}
+                <td class="phish">{{ row[5] }}</td>
+            {% else %}
+                <td class="safe">{{ row[5] }}</td>
+            {% endif %}
+
+            <td>{{ row[6] }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+
+    <a href="/" class="back-btn">⬅ Back to URL Checker</a>
+</div>
+</body>
+</html>

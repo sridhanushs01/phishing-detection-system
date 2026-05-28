@@ -1,0 +1,5 @@
+timestamp,url,is_phishing,ml_percent,behavior_score,behavior_result,details
+2025-11-25 21:48:48,https://www.perplexity.ai/,,,,,
+2025-11-25 21:58:24,amazon.com/redirect.php?url=http://evil.com,True,92,100,MALICIOUS,❌ Website uses HTTP (no encryption). Forced MALICIOUS.
+2025-11-25 21:58:56,http://testphp.vulnweb.com/login.php,True,79,100,MALICIOUS,❌ Website uses HTTP (no encryption). Forced MALICIOUS.
+2025-11-25 22:01:57,https://www.youtube.com/,False,40,0,SAFE,
